@@ -15,7 +15,6 @@ const config = [
   ...tseslint.configs.recommended,
 
   ...nextVitals,
-
   {
     files: ['**/*.{ts,tsx,js,jsx}'],
     languageOptions: {
@@ -52,7 +51,7 @@ const config = [
 
       // Sort imports in a consistent and logical order
       'simple-import-sort/imports': [
-        'error',
+        'warn',
         {
           groups: [
             ['^react$', '^next', '^@?\\w'],
