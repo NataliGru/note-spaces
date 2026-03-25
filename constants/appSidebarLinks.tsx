@@ -28,4 +28,4 @@ export const APP_SIDEBAR_LINKS = [
     link: Links.settings.index,
     icon: <Settings className='size-4' />,
   },
-] as const;
+];
