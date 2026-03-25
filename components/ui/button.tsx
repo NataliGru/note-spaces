@@ -23,7 +23,7 @@ const buttonVariants = cva(
           'border-border bg-muted text-foreground shadow-sm ' +
           'hover:bg-muted/80 ' +
           'aria-expanded:bg-muted aria-expanded:text-foreground ' +
-          'dark:border-input dark:bg-input/50 dark:hover:bg-input/70',
+          'dark:border-input dark:bg-input/70 dark:hover:bg-input/100',
       },
       size: {
         default:

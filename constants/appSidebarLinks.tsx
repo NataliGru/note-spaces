@@ -23,7 +23,7 @@ export const APP_SIDEBAR_LINKS: AppSidebarLink[] = [
   },
   {
     title: 'Favorites',
-    link: '',
+    link: Links.favorite.index,
     icon: <Star className='size-4' />,
   },
   {
