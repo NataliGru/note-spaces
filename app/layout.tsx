@@ -1,12 +1,15 @@
 import type { Metadata } from 'next';
 import { SN_Pro } from 'next/font/google';
 
-import { cn } from '@/lib/utils';
+import { MainLayout } from '@/components/layouts/mainLayout';
+import { cn } from '@/lib';
 
 import './globals.css';
 
 const sn_pro = SN_Pro({
   variable: '--font-sn-pro-sans',
+  subsets: ['latin', 'cyrillic'],
+  display: 'swap',
 });
 
 export const metadata: Metadata = {
@@ -23,9 +26,12 @@ export default function RootLayout({
   return (
     <html
       lang='en'
+      suppressHydrationWarning
       className={cn('h-full', 'antialiased', sn_pro.variable, 'font-sans')}
     >
-      <body className='flex min-h-full flex-col'>{children}</body>
+      <body className='min-h-full'>
+        <MainLayout>{children}</MainLayout>
+      </body>
     </html>
   );
 }
