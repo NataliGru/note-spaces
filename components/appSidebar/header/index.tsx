@@ -32,7 +32,7 @@ export const AppSidebarHeader = ({
         text={currentWorkspace}
         className={cn(
           isCollapsed ? 'w-0' : 'w-full',
-          'transition-width duration-300',
+          'transition-width duration-100',
         )}
       />
 
