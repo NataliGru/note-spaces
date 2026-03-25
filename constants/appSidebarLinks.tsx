@@ -1,8 +1,16 @@
+import { JSX } from 'react';
 import { LibraryBig, NotepadText, Settings, Star, Trash2 } from 'lucide-react';
 
 import { Links } from '@/settings';
+interface AppSidebarLink {
+  title: string;
+  link: string;
+  icon?: JSX.Element;
+  isActive?: boolean;
+  items?: AppSidebarLink[];
+}
 
-export const APP_SIDEBAR_LINKS = [
+export const APP_SIDEBAR_LINKS: AppSidebarLink[] = [
   {
     title: 'Notes',
     link: Links.notes.index,
@@ -15,7 +23,7 @@ export const APP_SIDEBAR_LINKS = [
   },
   {
     title: 'Favorites',
-    link: Links.favorite.index,
+    link: '',
     icon: <Star className='size-4' />,
   },
   {

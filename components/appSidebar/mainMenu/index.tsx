@@ -16,7 +16,7 @@ export const AppSidebarMenu = () => {
           key={item.link}
           title={item.title}
           link={item.link}
-          icon={item.icon}
+          icon={item?.icon}
           isActive={item.isActive}
         />
       ))}
