@@ -1,6 +1,11 @@
 'use client';
 
-import { SidebarHeader, SidebarTrigger, useSidebar } from '@/components/ui';
+import {
+  buttonVariants,
+  SidebarHeader,
+  SidebarTrigger,
+  useSidebar,
+} from '@/components/ui';
 import { cn } from '@/lib';
 
 import { MenuItem } from '../menuItem';
@@ -17,7 +22,12 @@ export const AppSidebarHeader = ({
   const isCollapsed = state === 'collapsed';
 
   return (
-    <SidebarHeader className='flex flex-row items-center justify-between border-[0.5px]'>
+    <SidebarHeader
+      className={cn(
+        isCollapsed ? 'px-0' : 'px-2',
+        'flex flex-row items-center border-[0.5px]',
+      )}
+    >
       <MenuItem
         text={currentWorkspace}
         className={cn(
@@ -26,7 +36,12 @@ export const AppSidebarHeader = ({
         )}
       />
 
-      <SidebarTrigger className='hidden self-end md:flex' />
+      <SidebarTrigger
+        className={cn(
+          buttonVariants({ variant: 'outline' }),
+          'hidden w-8 md:flex',
+        )}
+      />
     </SidebarHeader>
   );
 };

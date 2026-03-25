@@ -18,6 +18,15 @@ export const metadata: Metadata = {
     'A portfolio demo of a Notion-inspired notes workspace with offline support, autosave, and simple, fast note organization.',
 };
 
+// export const metadata: Metadata = {
+//   title: {
+//     template: '%s | Acme Dashboard',
+//     default: 'Acme Dashboard',
+//   },
+//   description: 'The official Next.js Learn Dashboard built with App Router.',
+//   metadataBase: new URL('https://next-learn-dashboard.vercel.sh'),
+// };
+
 export default function RootLayout({
   children,
 }: Readonly<{

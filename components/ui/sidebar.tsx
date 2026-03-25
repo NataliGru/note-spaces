@@ -267,7 +267,11 @@ function SidebarTrigger({
       }}
       {...props}
     >
-      {open ? <PanelLeftClose /> : <PanelLeftOpen />}
+      {open ? (
+        <PanelLeftClose className='size-4' />
+      ) : (
+        <PanelLeftOpen className='size-4' />
+      )}
       <span className='sr-only'>Toggle Sidebar</span>
     </Button>
   );

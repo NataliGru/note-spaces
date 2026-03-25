@@ -4,7 +4,7 @@ import dynamic from 'next/dynamic';
 
 import { SidebarFooter } from '@/components/ui';
 
-const ThemeToggle = dynamic(() => import('../../../themeToggle'), {
+const ThemeToggle = dynamic(() => import('../../../components/themeToggle'), {
   ssr: false,
 });
 

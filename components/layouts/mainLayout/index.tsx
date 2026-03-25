@@ -1,9 +1,8 @@
 import { ReactNode } from 'react';
 
+import { AppSidebar } from '@/components/appSidebar';
 import { SidebarTrigger } from '@/components/ui';
 import { AppProviders } from '@/providers';
-
-import { AppSidebar } from '../appSidebar';
 
 interface MainLayoutProps {
   children: ReactNode;

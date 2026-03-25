@@ -3,14 +3,27 @@
 import Link from 'next/link';
 
 import { ClampTextWithTooltip } from '@/components/clampTextWithTooltip';
-import { SidebarContent, SidebarMenuButton } from '@/components/ui';
+import {
+  buttonVariants,
+  SidebarContent,
+  SidebarMenuButton,
+} from '@/components/ui';
 import { APP_SIDEBAR_LINKS } from '@/constants';
+import { cn } from '@/lib';
 
 export const AppSidebarMenu = () => {
   return (
-    <SidebarContent className='gap-2 overflow-x-hidden overflow-y-auto'>
+    <SidebarContent className='gap-2 overflow-x-hidden overflow-y-auto p-2'>
       {APP_SIDEBAR_LINKS.map((item) => (
-        <SidebarMenuButton asChild key={item.link} tooltip={item.title}>
+        <SidebarMenuButton
+          asChild
+          key={item.link}
+          tooltip={item.title}
+          className={cn(
+            buttonVariants({ variant: 'outline' }),
+            'justify-start',
+          )}
+        >
           <Link href={item.link}>
             {item.icon && item.icon}
 
