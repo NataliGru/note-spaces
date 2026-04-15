@@ -1,13 +1,13 @@
 'use client';
 
 import { SidebarContent } from '@/components/ui';
-import { APP_SIDEBAR_LINKS } from '@/constants';
+import { generateAppSidebarLinks } from '@/constants';
 import { useActiveSidebarItems } from '@/hooks/useDetectActiveLink';
 
 import { MainMenuItem } from '../mainMenuItem';
 
 export const AppSidebarMenu = () => {
-  const sidebarItems = useActiveSidebarItems(APP_SIDEBAR_LINKS);
+  const sidebarItems = useActiveSidebarItems(generateAppSidebarLinks('1'));
 
   return (
     <SidebarContent className='gap-2 overflow-x-hidden overflow-y-auto p-2'>

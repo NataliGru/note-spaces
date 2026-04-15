@@ -3,34 +3,47 @@ import { getLinksFromPaths } from '@/utils';
 
 export const Paths = {
   index: '/',
-  notes: {
-    index: 'notes',
+  workspaces: {
+    index: 'workspaces',
     id: {
-      index: ':noteId',
+      index: ':workspaceId',
+      notes: {
+        index: 'notes',
+        id: {
+          index: ':noteId',
+        },
+      },
+      collections: {
+        index: 'collections',
+        id: {
+          index: ':collectionId',
+        },
+      },
+      favorites: {
+        index: 'favorites',
+      },
+      trash: {
+        index: 'trash',
+      },
     },
   },
-  collections: {
-    index: 'collections',
-    id: {
-      index: ':collectionId',
-    },
-  },
-  favorite: {
-    index: 'favorite',
-    id: {
-      index: ':noteId',
-    },
-  },
+
   profile: {
     index: 'profile',
-  },
-  trash: {
-    index: 'trash',
   },
   settings: {
     index: 'settings',
   },
 } as const;
+
+export const generatePathWithRouteParams = (
+  path: string,
+  params: Record<string, string>,
+): string => {
+  return Object.entries(params).reduce((acc, [key, value]) => {
+    return acc.replace(`:${key}`, value);
+  }, path);
+};
 
 export type RelativePathsType = typeof Paths;
 export type AbsolutePathsType = Expand<
